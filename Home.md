@@ -1,1 +1,1 @@
-Welcome to the discord-voicebot wiki!
+This is the wiki for the discord-voicebot, also known as Jerky! https://www.jerky.com
