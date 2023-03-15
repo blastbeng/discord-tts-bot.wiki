@@ -1,3 +1,3 @@
-This is the wiki for the discord-voicebot, also known as Jerky! https://jerkybot.io
+This is the wiki for Jerky the TTS Bot! https://jerkybot.io
 
 *** WIKI UNDER CONSTRUCTION ***
